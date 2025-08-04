@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tere Landing Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <style>
+      .green-circle {
+        width: 300px;
+        height: 300px;
+        background-color: #5ec576;
+        border-radius: 50%;
+        margin: auto;
+      }
+      .step-number {
+        width: 60.82px;
+        height: 60.82px;
+        border-radius: 50%;
+        border: 0.54px solid #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: #5ec576;
+        font-size: 3.5rem;
+        margin-bottom: 8px;
+      }
+      .step-title {
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+      @media (max-width: 768px) {
+        .green-circle {
+          margin: 30px auto;
+        }
+      }
+      .circle {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        margin: 0 5px;
+      }
+      li p {
+        color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-light bg-white">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="./logo1.png" alt="Logo" style="height: 40px;" />
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">How tere works</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tere Benefits</a></li>
+        <li class="nav-item ms-2">
+          <button class="btn text-white" style="background-color: #7bc576;">Help Center</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img
+            src="./img.png"
+            class="d-block mx-lg-auto img-fluid"
+            style="max-height: 400px; width: auto"
+            alt="Bootstrap Themes"
+            loading="lazy"
+          />
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold lh-1 mb-3">
+            DOWNLOAD APP, SAVE MONEY, MAKE FRIENDS!
+          </h1>
+          <p class="lead" style="color: rgb(167, 166, 166); font-weight: bold">
+            Its simple and its free. Play your part in reducing Carbon Footprint
+            and help Mother Nature to sustain its beauty. So what are you
+            waiting for ? Lets ride together
+          </p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <button type="button" class="btn btn-dark btn-lg px-4 me-md-2">
+             <i class="bi bi-google-play me-2"></i> Download
+            </button>
+            <button type="button" class="btn btn-dark btn-lg px-4">
+              <img src="./img1.png" alt="app-store" width="32" height="32">Download
+            </button>
+        </div>
+    </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- App Form -->
+    <form
+      class="row g-4 p-2 pb-0 mx-auto justify-content-center"
+      style="background-color: #7bc576; width: 90%; border-radius: 10px"
+    >
+      <div class="col-auto text-white">
+        <p class="mb-1">Let's go. Get a link</p>
+        <p class="mb-0">to download the app.</p>
+      </div>
+      <div class="col-auto">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Enter your phone number"
+          style="width: 300px"
+        />
+      </div>
+      <div class="col-auto">
+        <button
+          type="submit"
+          class="btn btn-dark mb-5"
+          style="font-weight: bold; font-size: smaller"
+        >
+          APPLY TO DRIVE
+        </button>
+      </div>
+    </form>
+
+    <!-- How it works -->
+    <div class="px-4 py-5 my-5 text-center">
+      <h3 class="display-5 fw-bold">
+        HOW <span style="color: #7bc576">TERE</span> WORKS
+      </h3>
+      <div class="col-lg-6 mx-auto">
+        <p
+          class="lead mb-4"
+          style="white-space: pre-line; font-weight: 300; color: grey"
+        >
+          Download and install the tere app. Enter your phone number and make
+          your user account. When approved you may start driving.
+        </p>
+      </div>
+    </div>
+
+    <!-- Steps Section -->
+    <div class="container my-5">
+      <div class="row text-center text-md-start align-items-center">
+        <div class="col-md-4 d-flex flex-column justify-content-center gap-4">
+          <div>
+            <div class="step-number">①</div>
+            <div class="step-title">REQUEST A RIDE</div>
+            <p style="color: grey">
+              Have to reach office or going for shopping?<br />Just put your
+              current location and destination and search a ride that suits you
+            </p>
+          </div>
+          <div>
+            <div class="step-number">③</div>
+            <div class="step-title">INSTANT NOTIFICATIONS</div>
+            <p style="color: grey">
+              Get instant notifications for your rides and be in contact with
+              fellow riders all the time
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="green-circle"></div>
+        </div>
+        <div class="col-md-4 d-flex flex-column justify-content-center gap-4">
+          <div>
+            <div class="step-number">②</div>
+            <div class="step-title">POST A RIDE</div>
+            <p style="color: grey">
+              Going somewhere but hate to travel alone – just post your ride
+              details and publish it
+            </p>
+          </div>
+          <div>
+            <div class="step-number">④</div>
+            <div class="step-title">CASHLESS PAYMENT</div>
+            <p style="color: grey">
+              Payment made easy by using your own Wallet – no more cash to carry
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dots -->
+    <div
+      class="little-circles d-flex justify-content-center align-items-center"
+    >
+      <div class="circle" style="background-color: #5ec576"></div>
+      <div class="circle" style="background-color: #7bc576"></div>
+      <div class="circle" style="background-color: #9cd576"></div>
+      <div class="circle" style="background-color: #bde576"></div>
+    </div>
+
+    <!-- Tere Benefits -->
+    <div class="px-4 py-5 my-5 text-center">
+      <h4 class="display-5 fw-bold">
+        <span style="color: #7bc576">TERE</span> BENEFITS
+      </h4>
+    </div>
+
+    <!-- Benefit Card 01 -->
+    <div class="card mb-3" style="max-width: 80%; margin: auto">
+      <div class="row g-0 align-items-center">
+        <div class="col-12 col-md-8 order-2 order-md-1">
+          <div class="card-body">
+            <h5 class="card-title">
+              <span style="color: #7bc576; font-weight: bold; font-size: 50px"
+                >01.</span
+              >
+              Flexible
+            </h5>
+            <h5 class="card-title">working hours</h5>
+            <p class="card-text text-secondary">
+              You can decide when, and how much
+            </p>
+            <p class="card-text text-secondary">time you want to drive.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 order-1 order-md-2">
+          <img src="./img4.png" class="img-fluid rounded-end w-90" alt="..." />
+        </div>
+      </div>
+    </div>
+
+    <!-- Benefit Card 02 (with fixed spacing) -->
+    <div class="card mb-3" style="max-width: 70%; margin: auto">
+      <div class="row g-0 align-items-stretch">
+        <div class="col-12 col-md-4">
+          <img
+            src="./img2.png"
+            class="img-fluid h-100"
+            alt="..."
+            style="object-fit: cover"
+          />
+        </div>
+        <div class="col-md-8 d-flex align-items-end">
+          <div class="card-body">
+            <h5 class="card-title">
+              <span style="color: #7bc576; font-weight: bold; font-size: 50px"
+                >02.</span
+              >
+              Earning
+            </h5>
+            <p class="card-text text-secondary mb-0">
+              By driving with tere you can
+            </p>
+            <p class="card-text text-secondary mb-0">earn more.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Benefit Card 03 (with mobile background behind) -->
+    <div
+      class="position-relative my-5"
+      style="max-width: 90%; padding-bottom: 150px"
+    >
+      <img
+        src="/mobile.png"
+        alt="Mobile"
+        class="position-absolute"
+        style="
+          z-index: 0;
+          width: 200px;
+          max-height: 450px;
+          opacity: 1;
+          transform: translate(230px, -60px);
+        "
+      />
+      <div
+        class="card mb-3 position-relative"
+        style="z-index: 1; max-width: 80%; margin: auto"
+      >
+        <div class="row g-0 align-items-center">
+          <div class="col-12 col-md-8 order-2 order-md-1">
+            <div class="card-body">
+              <h5 class="card-title">
+                <span style="color: #7bc576; font-weight: bold; font-size: 50px"
+                  >03.</span
+                >
+                <strong>Customer support 24/7</strong>
+              </h5>
+              <p
+                class="card-text text-secondary mb-0"
+                style="font-size: 1.1rem"
+              >
+                Tere is a local service provider and we are proud to
+              </p>
+              <p
+                class="card-text text-secondary mb-0"
+                style="font-size: 1.1rem"
+              >
+                support you in your local language. We are proud
+              </p>
+              <p
+                class="card-text text-secondary mb-0"
+                style="font-size: 1.1rem"
+              >
+                to be at your service 24/7!
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 order-1 order-md-2">
+            <img
+              src="./img3.png"
+              class="img-fluid rounded-end w-100"
+              alt="..."
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+   <div class="container mt-5">
+  <div class="row text-center text-md-start align-items-center">
+    <!-- Logo -->
+    <div class="col-12 col-md-2 mb-3 mb-md-0 d-flex justify-content-center justify-content-md-start">
+      <img
+        src="/logo.png"
+        class="img-thumbnail"
+        alt="Logo"
+        style="width: 150px; border: none"
+      />
+    </div>
+
+    <!-- Address Column 1 -->
+    <div class="col-6 col-md-2 mb-3">
+      <h5>Be Our Friends</h5>
+      <ul class="nav flex-column">
+        <li class="nav-item mb-2"><p>3, Seasons Park, Jakarta</p></li>
+        <li class="nav-item mb-2"><p>support@foodyar.co.id</p></li>
+        <li class="nav-item mb-2"><p>021-1111-2222</p></li>
+      </ul>
+    </div>
+
+    <!-- Address Column 2 -->
+    <div class="col-6 col-md-2 mb-3">
+      <h5>Be Our Friends</h5>
+      <ul class="nav flex-column">
+        <li class="nav-item mb-2"><p>3, Seasons Park, Jakarta</p></li>
+        <li class="nav-item mb-2"><p>support@foodyar.co.id</p></li>
+        <li class="nav-item mb-2"><p>021-1111-2222</p></li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="col-12 col-md-5 mt-3 mt-md-0 d-flex justify-content-center justify-content-md-end gap-2">
+      <button class="btn btn-dark" type="button" style="font-weight: bold">
+        <i class="bi bi-google-play me-2"></i> DOWNLOAD
+      </button>
+      <button class="btn btn-dark" type="button" style="font-weight: bold">
+        <img src="./img1.png" alt="app-store" width="24" height="24" class="me-2">
+        DOWNLOAD
+      </button>
+    </div>
+  </div>
+
+  <p class="text-center mt-4" style="color: #75bf7a">
+    All Rights Reserved tere by Codemetics 2025
+  </p>
+</div>
+<p class="text-center mt-4" style="color: #08420c">
+  Developed with ❤️ by <a href="https://github.com/anushadeveloper30" target="_blank" style="color: #05610b; text-decoration: underline;">Anusha Akhter</a>
+</p>
+
+  </body>
+</html>
